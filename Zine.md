@@ -5,6 +5,14 @@
 - Prefer hashes over arrays for primitive data structures
 - 48 pages max
 
+## Typography
+
+- Body: Atkinson HyperLegible Regular 12pt
+- Titles: Atkinson HyperLegible Bold Italic 18pt
+- Code: 
+
+Syntax highlighting: https://pinetools.com/syntax-highlighter
+
 ## Printing
 
 - Bleed print margins: 0.25"
