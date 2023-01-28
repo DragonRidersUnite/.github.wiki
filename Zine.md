@@ -30,4 +30,4 @@ Syntax highlighting: https://pinetools.com/syntax-highlighter
 Ships @ 3oz
 
 - $2 US
-- $4 international
+- $4 international (2 x $2 stamps + airmail sticker)
