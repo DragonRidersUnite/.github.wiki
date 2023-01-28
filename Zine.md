@@ -1,6 +1,6 @@
-Aim for 40~48 pages per issue.
-
 [Website](https://www.dragonriders.community/zine)
+
+Aim for 40~48 pages per issue.
 
 ## Style Guide
 
@@ -19,6 +19,7 @@ Syntax highlighting: https://pinetools.com/syntax-highlighter
 
 ## Printing
 
+- 5.5x8.5"
 - Bleed print margins: 0.25"
 - Double sided, flip side 2
 - $0.18/page grayscale at Office Depot, $4.32 for printing a 48 page 8.5x5.5" zine
