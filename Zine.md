@@ -17,6 +17,8 @@ Syntax highlighting: https://pinetools.com/syntax-highlighter
 
 - Bleed print margins: 0.25"
 - Double sided, flip side 2
+- $0.18/page grayscale at Office Depot, $4.32 for printing a 48 page 8.5x5.5" zine
+- bring my own paper for the covers
 
 ## Shipping
 
