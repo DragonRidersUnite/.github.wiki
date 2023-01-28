@@ -1,3 +1,7 @@
+Aim for 40~48 pages per issue.
+
+[Website](https://www.dragonriders.community/zine)
+
 ## Style Guide
 
 - American English
